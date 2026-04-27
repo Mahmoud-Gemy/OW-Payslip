@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول - نظام المرتبات</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+
+    <style>
+        body {
+            background-image: url("{{ url_for('static', filename='img/background.jpg') }}") !important;
+            background-size: cover !important;
+            background-position: center !important;
+            background-attachment: fixed !important;
+            background-repeat: no-repeat !important;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* تأكيد شفافية الكارت عشان الخلفية تبان من وراه بشكل شيك */
+        .login-card {
+            background: rgba(255, 255, 255, 0.92) !important;
+            backdrop-filter: blur(8px); /* تأثير ضبابي خفيف ورا الكارت */
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2) !important;
+        }
+
+        /* تأكيد أن زر الدخول يأخذ التنسيق الصحيح */
+        .btn-submit, .btn-primary {
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body>
+    <main class="login-card">
+        <img src="{{ url_for('static', filename='img/logo.png') }}" alt="شعار الشركة" class="login-logo">
+
+        <h1 class="welcome-message">مرحباً بك في نظام كشوفات المرتبات</h1>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="flash {{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <form method="post" action="{{ url_for('auth.login') }}">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"/>
+
+            <div class="form-group">
+                <label for="code">كود الموظف</label>
+                <input type="text" id="code" name="code" class="form-control" required autocomplete="username">
+            </div>
+            
+            <div class="form-group">
+                <label for="password">كلمة المرور</label>
+                <input type="password" id="password" name="password" class="form-control" required autocomplete="current-password">
+            </div>
+            
+            <button type="submit" class="btn-primary">تسجيل الدخول</button>
+        </form>
+    </main>
+</body>
+</html>

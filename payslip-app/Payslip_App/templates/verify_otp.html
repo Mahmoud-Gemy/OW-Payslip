@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>التحقق من الرمز</title>
+    <style>
+        body {
+            font-family: "Tajawal", sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            
+            /* -->> بداية التعديل: إضافة الخلفية <<-- */
+            /* تأكد أن Flask يتعرف على المسار الصحيح للصورة في مجلد static/img */
+            background-image: url("{{ url_for('static', filename='img/background.jpg') }}");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            /* -->> نهاية التعديل <<-- */
+        }
+
+        .login-card {
+            /* -->> بداية التعديل: تطبيق تأثير الزجاج المضبب <<-- */
+            background: rgba(0, 0, 0, 0.25); /* خلفية شبه شفافة داكنة */
+            backdrop-filter: blur(10px); /* تأثير الضبابية */
+            -webkit-backdrop-filter: blur(10px); /* لدعم متصفح سفاري */
+            
+            padding: 40px;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.18); /* حدود شفافة */
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37); /* ظل */
+            /* -->> نهاية التعديل <<-- */
+            
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+        }
+
+        /* -->> بداية التعديل: تكييف ألوان النصوص مع الخلفية الجديدة <<-- */
+        .welcome-message {
+            font-size: 1.2em;
+            color: #FFFFFF; /* تغيير للون الأبيض */
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 4px rgba(0,0,0,0.5); /* ظل للنص لزيادة الوضوح */
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+            text-align: right;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #f0f0f0; /* تغيير للون أبيض فاتح */
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5); /* ظل للنص */
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 12px;
+            /* خلفية شفافة للحقل */
+            background-color: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 8px;
+            text-align: center;
+            font-size: 1.2em;
+            letter-spacing: 5px;
+            box-sizing: border-box;
+            color: #FFFFFF; /* لون النص داخل الحقل */
+        }
+        
+        .form-control::placeholder {
+            color: #cccccc; /* لون placeholder */
+        }
+        /* -->> نهاية التعديل <<-- */
+
+        .btn-primary {
+            background-color: #002D62;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 16px;
+            transition: background-color 0.3s; /* تأثير عند تمرير الماوس */
+        }
+
+        .btn-primary:hover {
+            background-color: #003f8a;
+        }
+
+        /* الأنماط الخاصة بالرسائل الوميضية (flash messages) */
+        .flash { 
+            padding: 15px; 
+            border-radius: 8px; 
+            margin-bottom: 20px; 
+            font-weight: bold; 
+            text-align: center;
+            /* لجعل خلفية الرسائل الوميضية شفافة قليلاً ليتناسب مع التصميم */
+            background-color: rgba(255, 255, 255, 0.2); 
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px);
+            color: #FFFFFF; /* لون النص الافتراضي */
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+        }
+        .flash.success { 
+            background-color: rgba(144, 238, 144, 0.5); /* أخضر فاتح شبه شفاف */
+            color: #006400; /* أخضر داكن */
+        }
+        .flash.error { 
+            background-color: rgba(255, 99, 71, 0.5); /* أحمر طماطم شبه شفاف */
+            color: #8B0000; /* أحمر داكن */
+        }
+    </style>
+</head>
+<body>
+    <div class="login-card">
+        <p class="welcome-message">تم إرسال رمز التحقق إلى هاتفك</p>
+        {% with msgs = get_flashed_messages(with_categories=true) %}
+            {% if msgs %}{% for category, msg in msgs %}<p class="flash {{ category }}">{{ msg }}</p>{% endfor %}{% endif %}
+        {% endwith %}
+        <form method="post" action="{{ url_for('verify_otp') }}">
+            <div class="form-group">
+                <label for="otp">أدخل الرمز المكون من 6 أرقام</label>
+                <input type="text" id="otp" name="otp" class="form-control" required maxlength="6">
+            </div>
+            <button type="submit" class="btn-primary">تحقق والدخول</button>
+        </form>
+    </div>
+</body>
+</html>

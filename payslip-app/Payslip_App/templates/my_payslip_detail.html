@@ -1,0 +1,95 @@
+{% extends "base.html" %}
+
+{% block title %}تفاصيل راتبي{% endblock %}
+
+{% block page_styles %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/payslip.css') }}">
+{% endblock %}
+
+{% block content %}
+<div class="payslip-page-wrapper">
+    <div class="bg-shapes">
+        <span></span><span></span><span></span>
+    </div>
+
+    <article class="payslip-container">
+        <h1>
+            مفردات مرتب شهر {{ payslip.month }} / {{ payslip.year }}
+        </h1>
+
+        <table class="employee-info-table">
+            <tr>
+                <th scope="row">كود الموظف</th>
+                <td>{{ payslip.employee.code }}</td>
+                <th scope="row">اسم الموظف</th>
+                <td>{{ payslip.employee.name }}</td>
+            </tr>
+            <tr>
+                <th scope="row">الوظيفة</th>
+                <td>{{ payslip.details.basic_info.get('الوظيفة', '-') }}</td>
+                <th scope="row">اسم البنك</th>
+                <td>{{ payslip.details.basic_info.get('اسم البنك', '-') }}</td>
+            </tr>
+            <tr>
+                <th scope="row">رقم الحساب</th>
+                <td>{{ payslip.details.basic_info.get('رقم الحساب', '-') }}</td>
+                <th scope="row">تاريخ التعيين</th>
+                <td>{{ payslip.details.basic_info.get('تاريخ التعيين', '-') }}</td>
+            </tr>
+        </table>
+        
+        <div class="financial-columns">
+            <section class="column-card">
+                <h2 class="column-title ent-title">الاستحقاقات</h2>
+                <div class="items-list">
+                    {% for label, val in payslip.details.entitlements.items() %}
+                        <div class="item">
+                            <span class="item-label">{{ label }}</span>
+                            <span class="item-value">{{ "{:,.2f}".format(val|float) }}</span>
+                        </div>
+                    {% else %}
+                        <div class="item"><span class="item-label">لا يوجد</span></div>
+                    {% endfor %}
+                </div>
+                <div class="item total-row">
+                    <span>إجمالي الاستحقاقات</span>
+                    <span>{{ "{:,.2f}".format(payslip.total_entitlements|float) }}</span>
+                </div>
+            </section>
+
+            <section class="column-card">
+                <h2 class="column-title ded-title">الاستقطاعات</h2>
+                <div class="items-list">
+                    {% for label, val in payslip.details.deductions.items() %}
+                         <div class="item">
+                            <span class="item-label">{{ label }}</span>
+                            <span class="item-value">{{ "{:,.2f}".format(val|float) }}</span>
+                        </div>
+                    {% else %}
+                        <div class="item"><span class="item-label">لا يوجد</span></div>
+                    {% endfor %}
+                </div>
+                <div class="item total-row">
+                    <span>إجمالي الاستقطاعات</span>
+                    <span>{{ "{:,.2f}".format(payslip.total_deductions|float) }}</span>
+                </div>
+            </section>
+        </div>
+        
+        <div class="net-salary-container">
+            <h4>صافي المرتب المستحق</h4>
+            <div class="big-number">
+                {{ "{:,.2f}".format(payslip.net_salary|float) }}
+            </div>
+        </div>
+    </article>
+
+    <svg class="waves" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" aria-hidden="true">
+        <path fill="#002D62" fill-opacity="0.8" d="M0,64L60,80C120,96,240,128,360,133.3C480,139,600,117,720,112C840,107,960,117,1080,138.7C1200,160,1320,192,1380,208L1440,224L1440,320L1380,320C1320,320,1200,320,1080,320C960,320,840,320,720,320C600,320,480,320,360,320C240,320,120,320,60,320L0,320Z"></path>
+    </svg>
+</div>
+{% endblock %}
+
+{% block page_scripts %}
+    <script src="{{ url_for('static', filename='js/protection.js') }}"></script>
+{% endblock %}

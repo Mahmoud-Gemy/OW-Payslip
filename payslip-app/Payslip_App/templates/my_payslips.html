@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block title %}بيانات راتبي{% endblock %}
+
+{% block page_styles %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/accordion.css') }}">
+{% endblock %}
+
+
+{% block content %}
+<div class="content-card">
+    {# التحسين: استخدام h1 للعنوان الرئيسي #}
+    <h1><i class="fas fa-file-invoice-dollar"></i> عرض الرواتب الخاصة بي</h1>
+
+    {% if payslip_data %}
+        <div class="accordion">
+            {% for year, months in payslip_data.items() %}
+                {# التحسين: استخدام <details> و <summary> بدل div و JS #}
+                <details class="accordion-item">
+                    <summary>
+                        <span>سنة {{ year }}</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </summary>
+                    <div class="accordion-content">
+                        <div class="months-grid">
+                            {% for month in months %}
+                            <div class="month-card">
+                                <a href="{{ url_for('main.my_payslip_detail', year=year, month=month) }}"> 
+                                    {{ month }}
+                                </a>
+                            </div>
+                            {% endfor %}
+                        </div>
+                    </div>
+                </details>
+            {% endfor %}
+        </div>
+    {% else %}
+        <p style="text-align: center; margin-top: 20px;">لم يتم رفع أي رواتب لك بعد.</p>
+    {% endif %}
+</div>
+{% endblock %}
+
+{# لا يوجد بلوك للـ scripts لأننا لم نعد بحاجة لـ JavaScript! #}

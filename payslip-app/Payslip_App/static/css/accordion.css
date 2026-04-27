@@ -1,0 +1,88 @@
+/* static/css/accordion.css */
+
+.content-card {
+    background-color: white;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+    border: 1px solid #e2e8f0;
+}
+
+.content-card h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #333;
+}
+
+/* Styling the new <details> element */
+.accordion-item {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+
+/* Styling the new <summary> element */
+.accordion-item summary {
+    background: #002D62;
+    color: #fff;
+    padding: 15px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none; /* Hide the default triangle marker */
+}
+
+/* Hide default marker in Webkit browsers */
+.accordion-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.accordion-item summary i {
+    transition: transform 0.3s ease;
+}
+
+/* Rotate the icon when the accordion is open */
+.accordion-item[open] > summary i {
+    transform: rotate(180deg);
+}
+
+.accordion-content {
+    padding: 15px;
+    background: #f9f9f9;
+    border-top: 1px solid #ddd;
+}
+
+.months-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.month-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.month-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.month-card a {
+    color: #002D62;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 16px;
+}

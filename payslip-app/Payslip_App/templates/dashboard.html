@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+
+{% block title %}لوحة التحكم - EFCO{% endblock %}
+
+{% block body_class %}full-screen-page{% endblock %}
+
+{% block page_styles %}
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/founder.css') }}">
+    <style>
+        /* إضافة ستايل سريع لتحسين شكل رسالة الترحيب */
+        .welcome-card {
+            background: rgba(255, 255, 255, 0.9); /* خلفية بيضاء شفافة عشان الباكجروند تبان */
+            border-radius: 15px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            max-width: 800px;
+            margin: 50px auto;
+        }
+        .welcome-title {
+            color: #2c3e50;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        .welcome-text {
+            color: #7f8c8d;
+            font-size: 1.2rem;
+        }
+    </style>
+{% endblock %}
+
+{% block content %}
+<div id="founder-page-wrapper">
+
+    <div class="gradient-background"></div>
+    <div class="threads-overlay"></div>
+
+    <main class="content-container">
+        
+        <div class="company-logo fade-in-up delay-1">
+            <img src="{{ url_for('static', filename='img/logo.png') }}" alt="شعار الشركة">
+        </div>
+
+        <article class="welcome-card fade-in-up delay-2">
+            
+            <h1 class="welcome-title fade-in-up delay-3">
+                مرحباً بك {{ name }}! 👋
+            </h1>
+            
+            <p class="welcome-text fade-in-up delay-4">
+                يوماً سعيداً في عملك مع مجموعة النساجون الشرقيون.
+                <br>
+               
+            </p>
+
+            <div class="divider-container fade-in-up delay-5">
+                <svg class="divider-svg" width="250" height="20" viewBox="0 0 250 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M50 10H0" stroke="url(#p1)" stroke-opacity="0.7"/>
+                    <path d="M250 10H200" stroke="url(#p2)" stroke-opacity="0.7"/>
+                    <path d="M100 10L125 0L150 10L125 20L100 10Z" stroke="url(#p3)"/>
+                    <path d="M110 10L125 4L140 10L125 16L110 10Z" stroke="url(#p4)"/>
+                    <defs>
+                        <linearGradient id="p1" x1="50" y1="10.5" x2="0" y2="10.5" gradientUnits="userSpaceOnUse"><stop stop-color="#facc15" stop-opacity="0"/><stop offset="1" stop-color="#facc15"/></linearGradient>
+                        <linearGradient id="p2" x1="250" y1="9.5" x2="200" y2="9.5" gradientUnits="userSpaceOnUse"><stop stop-color="#facc15" stop-opacity="0"/><stop offset="1" stop-color="#facc15"/></linearGradient>
+                        <linearGradient id="p3" x1="125" y1="0" x2="125" y2="20" gradientUnits="userSpaceOnUse"><stop stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0.5"/></linearGradient>
+                        <linearGradient id="p4" x1="125" y1="4" x2="125" y2="16" gradientUnits="userSpaceOnUse"><stop stop-color="#facc15"/><stop offset="1" stop-color="#facc15" stop-opacity="0.6"/></linearGradient>
+                    </defs>
+                </svg>
+            </div>
+
+        </article>
+    </main>
+</div>
+{% endblock %}

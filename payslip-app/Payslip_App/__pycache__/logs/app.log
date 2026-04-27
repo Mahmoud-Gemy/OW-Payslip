@@ -1,0 +1,691 @@
+[2026-04-08 16:16:35,792] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-08 16:23:45,334] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-08 16:23:47,514] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-08 16:25:39,154] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-08 16:25:51,959] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-08 16:25:53,427] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-08 16:47:05,995] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-08 16:47:05,995] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-08 16:50:23,489] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-08 16:50:24,656] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-09 12:00:56,113] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-09 12:00:58,543] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-09 12:04:45,629] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-09 12:04:53,124] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-09 12:04:54,301] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-09 12:07:38,482] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-09 12:08:20,114] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-09 12:08:21,421] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-09 12:09:33,045] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-09 12:10:48,724] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-09 12:10:54,272] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-09 12:10:55,440] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-09 12:15:31,443] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-09 12:15:32,563] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-09 12:33:19,964] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-09 12:55:36,903] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-09 12:55:38,044] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-09 15:39:59,580] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-09 15:40:00,838] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-09 15:45:57,874] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-09 15:50:54,469] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-09 15:50:55,626] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-09 15:54:28,707] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-09 15:54:29,898] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-09 16:29:48,831] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-09 16:29:50,978] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-11 11:31:41,580] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-11 11:31:42,891] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-11 11:41:06,031] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-11 11:41:07,968] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-11 11:44:26,405] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-11 11:44:27,664] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-11 11:50:19,981] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-11 11:53:28,340] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-11 11:55:37,390] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-11 11:58:59,742] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-11 12:08:02,232] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-11 12:19:59,342] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-11 12:20:00,493] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-11 12:20:21,644] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-11 12:20:30,366] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-11 12:20:31,447] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 11:10:33,708] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 11:10:36,426] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 11:11:06,484] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 11:13:01,230] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 11:13:32,732] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 11:26:08,134] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 11:26:32,005] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 11:26:33,488] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 11:40:54,263] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 11:40:55,846] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 11:46:08,942] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 11:55:55,696] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 11:55:57,273] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 11:59:58,942] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 12:06:59,789] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 12:21:59,144] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 13:01:49,357] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 13:22:48,722] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 13:22:52,959] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 13:27:07,555] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 13:27:10,549] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 13:33:52,398] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 13:54:53,238] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 14:13:11,344] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 14:20:53,204] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 14:20:54,817] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 14:26:38,051] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 14:26:39,320] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 14:28:10,192] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 14:29:56,360] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 14:30:33,514] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 14:36:39,928] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 14:41:30,014] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 14:41:45,700] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-12 14:41:46,897] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-16 00:04:53,385] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-16 00:04:55,029] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-16 00:06:10,599] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-16 01:04:17,150] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-16 01:06:09,594] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-16 01:06:11,466] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-16 01:08:26,249] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-16 01:08:27,892] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-16 01:08:50,141] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-16 01:12:16,024] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-16 01:12:48,301] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-16 01:28:58,586] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-16 01:29:18,995] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-16 01:29:20,521] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-16 01:29:51,701] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-16 01:29:53,507] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-16 01:34:50,629] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-16 01:35:05,219] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-16 01:35:06,858] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-16 01:35:34,610] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-21 14:15:07,754] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-21 14:15:07,824] ERROR in db: ❌ FATAL ERROR: Could not connect to the database. Details: (psycopg2.OperationalError) connection to server at "localhost" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user "Efco"
+connection to server at "localhost" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user "Efco"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+[2026-04-21 14:15:08,748] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-21 14:15:08,819] ERROR in db: ❌ FATAL ERROR: Could not connect to the database. Details: (psycopg2.OperationalError) connection to server at "localhost" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user "Efco"
+connection to server at "localhost" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user "Efco"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+[2026-04-21 14:18:44,628] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-21 14:18:44,690] INFO in db: ✅ Database connection established successfully.
+[2026-04-21 14:18:45,514] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-21 14:18:45,583] INFO in db: ✅ Database connection established successfully.
+[2026-04-21 14:30:59,469] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-21 14:30:59,492] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-21 14:30:59,566] INFO in db: ✅ Database connection established successfully.
+[2026-04-21 14:30:59,572] INFO in db: ✅ Database connection established successfully.
+[2026-04-21 14:30:59,624] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-21 14:30:59,685] INFO in db: ✅ Database connection established successfully.
+[2026-04-21 16:35:42,634] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-21 16:35:42,697] INFO in db: ✅ Database connection established successfully.
+[2026-04-21 16:35:42,868] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-21 16:35:42,933] INFO in db: ✅ Database connection established successfully.
+[2026-04-21 16:35:42,951] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-21 16:35:43,021] INFO in db: ✅ Database connection established successfully.
+[2026-04-21 16:38:10,655] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-21 16:38:10,724] INFO in db: ✅ Database connection established successfully.
+[2026-04-21 17:32:57,700] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-21 17:32:57,780] INFO in db: ✅ Database connection established successfully.
+[2026-04-21 17:41:20,833] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-21 17:41:20,897] INFO in db: ✅ Database connection established successfully.
+[2026-04-21 17:46:01,065] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-21 17:46:01,123] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 16:49:10,386] ERROR in app: Exception on /login [GET]
+Traceback (most recent call last):
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 1455, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 869, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 867, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 852, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/payslip_app/routes/auth_routes.py", line 71, in login
+    return render_template('login.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/templating.py", line 152, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/templating.py", line 133, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "/home/efcopayroll/payslip-app/payslip_app/templates/login.html", line 29, in top-level template code
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"/>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/jinja2/utils.py", line 92, in from_obj
+    if hasattr(obj, "jinja_pass_arg"):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+jinja2.exceptions.UndefinedError: 'csrf_token' is undefined
+[2026-04-24 16:49:11,786] ERROR in app: Exception on /login [GET]
+Traceback (most recent call last):
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 1455, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 869, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 867, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 852, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/payslip_app/routes/auth_routes.py", line 71, in login
+    return render_template('login.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/templating.py", line 152, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/templating.py", line 133, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "/home/efcopayroll/payslip-app/payslip_app/templates/login.html", line 29, in top-level template code
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"/>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/jinja2/utils.py", line 92, in from_obj
+    if hasattr(obj, "jinja_pass_arg"):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+jinja2.exceptions.UndefinedError: 'csrf_token' is undefined
+[2026-04-24 16:49:17,311] ERROR in app: Exception on /login [GET]
+Traceback (most recent call last):
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 1455, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 869, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 867, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 852, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/payslip_app/routes/auth_routes.py", line 71, in login
+    return render_template('login.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/templating.py", line 152, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/templating.py", line 133, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "/home/efcopayroll/payslip-app/payslip_app/templates/login.html", line 29, in top-level template code
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"/>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/jinja2/utils.py", line 92, in from_obj
+    if hasattr(obj, "jinja_pass_arg"):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+jinja2.exceptions.UndefinedError: 'csrf_token' is undefined
+[2026-04-24 16:50:24,815] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 16:50:25,110] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 16:50:43,271] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 16:50:43,401] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 16:50:55,978] ERROR in app: Exception on /login [GET]
+Traceback (most recent call last):
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 1455, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 869, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 867, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 852, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/payslip_app/routes/auth_routes.py", line 71, in login
+    return render_template('login.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/templating.py", line 152, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/templating.py", line 133, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "/home/efcopayroll/payslip-app/payslip_app/templates/login.html", line 29, in top-level template code
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"/>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/jinja2/utils.py", line 92, in from_obj
+    if hasattr(obj, "jinja_pass_arg"):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+jinja2.exceptions.UndefinedError: 'csrf_token' is undefined
+[2026-04-24 16:59:27,285] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 16:59:27,471] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 16:59:30,564] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 16:59:30,688] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 16:59:36,361] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 16:59:36,493] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 17:37:52,535] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 17:37:52,729] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 17:37:57,968] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 17:37:58,081] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 17:37:59,813] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 17:38:00,008] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 17:43:39,586] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 17:43:39,771] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 17:43:44,265] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 17:43:44,378] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 17:43:45,159] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 17:43:45,361] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 17:59:58,301] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 17:59:58,521] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 18:03:56,676] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 18:03:56,747] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 18:10:40,130] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 18:10:40,344] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 18:18:09,737] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 18:18:09,874] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 18:18:11,393] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 18:18:11,520] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 20:06:28,823] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 20:06:29,009] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 20:09:54,399] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 20:09:54,538] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 20:09:56,209] ERROR in app: Exception on /dashboard [GET]
+Traceback (most recent call last):
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/payslip_app/utils.py", line 12, in decorated_function
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/payslip_app/routes/main_routes.py", line 22, in dashboard
+    return render_template('dashboard.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "/home/efcopayroll/payslip-app/payslip_app/templates/dashboard.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "/home/efcopayroll/payslip-app/payslip_app/templates/base.html", line 67, in top-level template code
+    {% block content %}{% endblock %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/payslip_app/templates/dashboard.html", line 120, in block 'content'
+    أهلاً، <span>{{ current_user.username }}</span>
+    ^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/jinja2/environment.py", line 490, in getattr
+    return getattr(obj, attribute)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+jinja2.exceptions.UndefinedError: 'current_user' is undefined
+[2026-04-24 20:09:57,648] ERROR in app: Exception on /dashboard [GET]
+Traceback (most recent call last):
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/payslip_app/utils.py", line 12, in decorated_function
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/payslip_app/routes/main_routes.py", line 22, in dashboard
+    return render_template('dashboard.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "/home/efcopayroll/payslip-app/payslip_app/templates/dashboard.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "/home/efcopayroll/payslip-app/payslip_app/templates/base.html", line 67, in top-level template code
+    {% block content %}{% endblock %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/payslip_app/templates/dashboard.html", line 120, in block 'content'
+    أهلاً، <span>{{ current_user.username }}</span>
+    ^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/jinja2/environment.py", line 490, in getattr
+    return getattr(obj, attribute)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+jinja2.exceptions.UndefinedError: 'current_user' is undefined
+[2026-04-24 20:09:58,469] ERROR in app: Exception on /dashboard [GET]
+Traceback (most recent call last):
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/payslip_app/utils.py", line 12, in decorated_function
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/payslip_app/routes/main_routes.py", line 22, in dashboard
+    return render_template('dashboard.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "/home/efcopayroll/payslip-app/payslip_app/templates/dashboard.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "/home/efcopayroll/payslip-app/payslip_app/templates/base.html", line 67, in top-level template code
+    {% block content %}{% endblock %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/payslip_app/templates/dashboard.html", line 120, in block 'content'
+    أهلاً، <span>{{ current_user.username }}</span>
+    ^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/jinja2/environment.py", line 490, in getattr
+    return getattr(obj, attribute)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+jinja2.exceptions.UndefinedError: 'current_user' is undefined
+[2026-04-24 20:09:59,878] ERROR in app: Exception on /dashboard [GET]
+Traceback (most recent call last):
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/payslip_app/utils.py", line 12, in decorated_function
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/payslip_app/routes/main_routes.py", line 22, in dashboard
+    return render_template('dashboard.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "/home/efcopayroll/payslip-app/payslip_app/templates/dashboard.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "/home/efcopayroll/payslip-app/payslip_app/templates/base.html", line 67, in top-level template code
+    {% block content %}{% endblock %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/payslip_app/templates/dashboard.html", line 120, in block 'content'
+    أهلاً، <span>{{ current_user.username }}</span>
+    ^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/jinja2/environment.py", line 490, in getattr
+    return getattr(obj, attribute)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+jinja2.exceptions.UndefinedError: 'current_user' is undefined
+[2026-04-24 20:10:00,966] ERROR in app: Exception on /dashboard [GET]
+Traceback (most recent call last):
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/payslip_app/utils.py", line 12, in decorated_function
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/payslip_app/routes/main_routes.py", line 22, in dashboard
+    return render_template('dashboard.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "/home/efcopayroll/payslip-app/payslip_app/templates/dashboard.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "/home/efcopayroll/payslip-app/payslip_app/templates/base.html", line 67, in top-level template code
+    {% block content %}{% endblock %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/payslip_app/templates/dashboard.html", line 120, in block 'content'
+    أهلاً، <span>{{ current_user.username }}</span>
+    ^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/jinja2/environment.py", line 490, in getattr
+    return getattr(obj, attribute)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+jinja2.exceptions.UndefinedError: 'current_user' is undefined
+[2026-04-24 20:29:06,387] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 20:29:06,532] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 20:35:46,381] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 20:35:46,589] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 20:35:48,723] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 20:35:48,857] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 21:55:55,805] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 21:55:55,998] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 23:15:24,614] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 23:15:24,768] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 23:16:04,315] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 23:16:04,460] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 23:17:03,934] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 23:17:04,134] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 23:17:31,431] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 23:17:31,630] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 23:18:06,984] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 23:18:07,207] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 23:27:30,752] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 23:27:30,936] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 23:27:31,054] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 23:27:31,135] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 23:27:37,248] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 23:27:37,373] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 23:34:37,965] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 23:34:38,134] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 23:34:54,385] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 23:34:54,566] INFO in db: ✅ Database connection established successfully.
+[2026-04-24 23:35:31,688] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-24 23:35:31,864] INFO in db: ✅ Database connection established successfully.
+[2026-04-25 10:42:53,004] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-25 10:42:53,205] INFO in db: ✅ Database connection established successfully.
+[2026-04-25 10:43:19,651] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-25 10:43:19,844] INFO in db: ✅ Database connection established successfully.
+[2026-04-25 10:46:51,472] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-25 10:46:51,595] INFO in db: ✅ Database connection established successfully.
+[2026-04-25 10:47:16,491] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-25 10:47:16,682] INFO in db: ✅ Database connection established successfully.
+[2026-04-25 10:52:15,046] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-25 10:52:15,218] INFO in db: ✅ Database connection established successfully.
+[2026-04-25 11:08:36,717] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-25 11:08:36,840] INFO in db: ✅ Database connection established successfully.
+[2026-04-25 11:10:39,392] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-25 11:10:39,553] INFO in db: ✅ Database connection established successfully.
+[2026-04-25 11:48:02,015] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-25 11:48:02,202] INFO in db: ✅ Database connection established successfully.
+[2026-04-25 11:48:26,564] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-25 11:48:26,685] INFO in db: ✅ Database connection established successfully.
+[2026-04-25 11:49:20,901] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-25 11:49:21,069] INFO in db: ✅ Database connection established successfully.
+[2026-04-25 12:10:00,494] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-25 12:10:00,706] INFO in db: ✅ Database connection established successfully.
+[2026-04-25 12:10:15,017] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-25 12:10:15,196] INFO in db: ✅ Database connection established successfully.
+[2026-04-25 12:10:15,221] ERROR in app: Exception on /admin/edit_employee/900 [POST]
+Traceback (most recent call last):
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/payslip_app/utils.py", line 28, in decorated_function
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/payslip_app/routes/admin_routes.py", line 157, in edit_employee
+    flash(f'تم تحديث بيانات الموظف {employee.name} بنجاح.', 'success')
+                                    ^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/sqlalchemy/orm/attributes.py", line 566, in __get__
+    return self.impl.get(state, dict_)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/sqlalchemy/orm/attributes.py", line 1086, in get
+    value = self._fire_loader_callables(state, key, passive)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/sqlalchemy/orm/attributes.py", line 1116, in _fire_loader_callables
+    return state._load_expired(state, passive)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/sqlalchemy/orm/state.py", line 798, in _load_expired
+    self.manager.expired_attribute_loader(self, toload, passive)
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/sqlalchemy/orm/loading.py", line 1582, in load_scalar_attributes
+    raise orm_exc.DetachedInstanceError(
+sqlalchemy.orm.exc.DetachedInstanceError: Instance <Employee at 0x7df9d8acda90> is not bound to a Session; attribute refresh operation cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-04-25 12:10:35,722] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-25 12:10:35,892] INFO in db: ✅ Database connection established successfully.
+[2026-04-25 12:10:35,910] ERROR in app: Exception on /admin/edit_employee/900 [POST]
+Traceback (most recent call last):
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/payslip_app/utils.py", line 28, in decorated_function
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/payslip_app/routes/admin_routes.py", line 157, in edit_employee
+    flash(f'تم تحديث بيانات الموظف {employee.name} بنجاح.', 'success')
+                                    ^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/sqlalchemy/orm/attributes.py", line 566, in __get__
+    return self.impl.get(state, dict_)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/sqlalchemy/orm/attributes.py", line 1086, in get
+    value = self._fire_loader_callables(state, key, passive)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/sqlalchemy/orm/attributes.py", line 1116, in _fire_loader_callables
+    return state._load_expired(state, passive)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/sqlalchemy/orm/state.py", line 798, in _load_expired
+    self.manager.expired_attribute_loader(self, toload, passive)
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/sqlalchemy/orm/loading.py", line 1582, in load_scalar_attributes
+    raise orm_exc.DetachedInstanceError(
+sqlalchemy.orm.exc.DetachedInstanceError: Instance <Employee at 0x7df9d8a91640> is not bound to a Session; attribute refresh operation cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-04-25 12:11:06,067] ERROR in app: Exception on /admin/edit_employee/913 [POST]
+Traceback (most recent call last):
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/payslip_app/utils.py", line 28, in decorated_function
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/payslip_app/routes/admin_routes.py", line 157, in edit_employee
+    flash(f'تم تحديث بيانات الموظف {employee.name} بنجاح.', 'success')
+                                    ^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/sqlalchemy/orm/attributes.py", line 566, in __get__
+    return self.impl.get(state, dict_)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/sqlalchemy/orm/attributes.py", line 1086, in get
+    value = self._fire_loader_callables(state, key, passive)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/sqlalchemy/orm/attributes.py", line 1116, in _fire_loader_callables
+    return state._load_expired(state, passive)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/sqlalchemy/orm/state.py", line 798, in _load_expired
+    self.manager.expired_attribute_loader(self, toload, passive)
+  File "/home/efcopayroll/payslip-app/venv/lib/python3.12/site-packages/sqlalchemy/orm/loading.py", line 1582, in load_scalar_attributes
+    raise orm_exc.DetachedInstanceError(
+sqlalchemy.orm.exc.DetachedInstanceError: Instance <Employee at 0x7df9da93a450> is not bound to a Session; attribute refresh operation cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-04-25 12:17:25,338] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-25 12:17:25,506] INFO in db: ✅ Database connection established successfully.
+[2026-04-25 12:17:25,634] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-25 12:17:25,815] INFO in db: ✅ Database connection established successfully.
+[2026-04-25 12:22:11,115] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-25 12:22:11,259] INFO in db: ✅ Database connection established successfully.
+[2026-04-25 12:22:19,618] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-25 12:22:19,759] INFO in db: ✅ Database connection established successfully.
+[2026-04-25 13:17:13,804] INFO in db: Initializing new Database Engine (Lazy Loading)...
+[2026-04-25 13:17:13,990] INFO in db: ✅ Database connection established successfully.

@@ -1,0 +1,8 @@
+redis-server
+
+
+
+venv\Scripts\activate
+
+celery -A celery_runner.celery worker --loglevel=info --pool=solo
+python run.py

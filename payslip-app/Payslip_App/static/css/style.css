@@ -1,0 +1,215 @@
+/* static/css/style.css - The Refactored & Enhanced Version */
+
+/* ==========================================================================
+   1. CSS Variables & Theme Setup (Light & Dark Mode)
+   ========================================================================== */
+:root {
+  /* This is the default Light Theme */
+  --color-brand-primary: #002D62;
+  --color-brand-secondary: #004aad;
+  --color-background: #f4f7f6;
+  --color-text-primary: #333;
+  --color-text-secondary: #555;
+  --color-text-on-brand: #ffffff;
+  --color-border: #e0e0e0;
+
+  --color-sidebar-bg: #1a2226;
+  --color-sidebar-link: #bdc3c7;
+  --color-sidebar-link-hover-bg: #2c3e50;
+  --color-sidebar-divider: #444;
+
+  --color-flash-success-bg: #d4edda;
+  --color-flash-success-text: #155724;
+  --color-flash-error-bg: #f8d7da;
+  --color-flash-error-text: #721c24;
+
+  --header-height: 60px;
+  --sidebar-width: 250px;
+  --border-radius-main: 8px;
+  --font-family-main: "Tajawal", sans-serif;
+}
+
+[data-theme="dark"] {
+  /* This is the Dark Theme override */
+  --color-background: #0f172a;
+  --color-text-primary: #e2e8f0;
+  --color-text-secondary: #94a3b8;
+  --color-border: #334155;
+
+  /* You can also override other variables for dark mode if needed */
+}
+
+/* ==========================================================================
+   2. Page Transition Animation
+   ========================================================================== */
+@keyframes fadeInPage {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ==========================================================================
+   3. General Body & Layout Styles
+   ========================================================================== */
+body {
+  font-family: var(--font-family-main);
+  margin: 0;
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  overflow-x: hidden;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body:not(.full-screen-page) {
+  padding-top: var(--header-height);
+}
+
+/* Header */
+header.top-bar {
+  background-color: var(--color-brand-primary);
+  color: var(--color-text-on-brand);
+  padding: 0 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: var(--header-height);
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 100%;
+  z-index: 1002;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header.top-bar h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+/* Menu Button */
+.menu-btn {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  background: var(--color-brand-primary);
+  color: var(--color-text-on-brand);
+  font-size: 22px;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  z-index: 1100;
+  transition: background-color 0.3s;
+  border: none;
+}
+.menu-btn:hover {
+  background: var(--color-brand-secondary);
+}
+
+/* Sidebar */
+aside.sidebar {
+  width: var(--sidebar-width);
+  background-color: var(--color-sidebar-bg);
+  color: var(--color-text-on-brand);
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  right: calc(-1 * var(--sidebar-width)); /* Use calc for robustness */
+  transition: right 0.3s ease;
+  z-index: 1200;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px 0;
+  box-sizing: border-box;
+}
+aside.sidebar.open {
+  right: 0;
+}
+
+.sidebar-logo {
+  text-align: center;
+  padding: 0 15px;
+}
+.sidebar-logo img {
+  max-width: 150px;
+  height: auto;
+}
+.sidebar-divider {
+  border: 0;
+  border-top: 1px solid var(--color-sidebar-divider);
+  width: 90%;
+  margin: 20px auto;
+}
+
+/* Sidebar Navigation Links */
+nav.sidebar-links a {  
+  padding: 15px 25px;  
+  text-decoration: none;  
+  font-size: 18px;  
+  color: var(--color-sidebar-link);  
+  display: block;  
+  transition: background-color 0.3s, color 0.3s;
+}
+nav.sidebar-links a:hover {  
+  background-color: var(--color-sidebar-link-hover-bg);  
+  color: var(--color-text-on-brand);  
+}
+nav.sidebar-links a i {
+  margin-left: 10px;
+  width: 20px;
+  text-align: center;
+}
+.logout-link {
+  border-top: 1px solid var(--color-sidebar-divider);
+  color: #ef4444 !important; /* Kept important for high specificity */
+}
+.logout-link:hover {
+  background-color: #ef4444;
+  color: white !important;
+}
+
+/* Overlay */
+.overlay {
+  position: fixed;
+  top: 0; right: 0; bottom: 0; left: 0;
+  background: rgba(0,0,0,0.4);
+  display: none;
+  z-index: 1150;
+}
+.overlay.show {
+  display: block;
+}
+
+/* Main Content */
+main.main-content {
+  width: 100%;
+}
+.page-content {
+  padding: 20px;
+  /* Applying the new animation here */
+  animation: fadeInPage 0.7s ease-out forwards;
+}
+
+/* Flash Messages */
+.flash {
+  padding: 15px;
+  border-radius: var(--border-radius-main);
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: bold;
+}
+.flash.success {
+  background-color: var(--color-flash-success-bg);
+  color: var(--color-flash-success-text);
+  border: 1px solid var(--color-flash-success-text);
+}
+.flash.error {
+  background-color: var(--color-flash-error-bg);
+  color: var(--color-flash-error-text);
+  border: 1px solid var(--color-flash-error-text);
+}

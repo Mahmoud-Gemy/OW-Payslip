@@ -1,0 +1,166 @@
+/* static/css/payslip.css */
+
+.payslip-page-wrapper {
+    background: linear-gradient(135deg, #f0f4f9, #e8f0fe);
+    position: relative;
+    overflow: hidden; /* Important for containing background elements */
+    padding: 1px 0; /* Fixes potential margin collapse issues */
+}
+
+/* Animated background shapes */
+.bg-shapes {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    overflow: hidden;
+    z-index: 0;
+}
+.bg-shapes span {
+    position: absolute;
+    display: block;
+    width: 60px;
+    height: 60px;
+    background: rgba(0, 45, 98, 0.08);
+    border-radius: 50%;
+    animation: float 10s infinite ease-in-out;
+}
+.bg-shapes span:nth-child(1) { top: 10%; left: 20%; animation-duration: 8s; }
+.bg-shapes span:nth-child(2) { top: 50%; left: 80%; animation-duration: 12s; }
+.bg-shapes span:nth-child(3) { top: 70%; left: 10%; animation-duration: 15s; }
+
+@keyframes float {
+    0% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-20px) scale(1.1); }
+    100% { transform: translateY(0) scale(1); }
+}
+
+/* Decorative waves SVG */
+.waves {
+    position: fixed;
+    bottom: -5px; /* Ensure it covers the very bottom */
+    left: 0;
+    width: 100%;
+    z-index: 0;
+}
+
+/* Main payslip container */
+.payslip-container {
+    position: relative;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    padding: 30px 40px;
+    max-width: 950px;
+    margin: 60px auto;
+    z-index: 1;
+    animation: fadeInUp 1s ease;
+}
+
+.payslip-container h1 {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 25px;
+    background: linear-gradient(90deg, #002D62, #16a34a);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px rgba(0,45,98,0.3); }
+    to { text-shadow: 0 0 20px rgba(22,163,74,0.5); }
+}
+
+/* Employee info table */
+.employee-info-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+.employee-info-table th, .employee-info-table td {
+    padding: 9px 12px;
+    border: 1px solid #eee;
+    text-align: right;
+}
+.employee-info-table th {
+    background-color: #f9fafb;
+    font-weight: bold;
+    width: 15%;
+}
+
+/* Financial columns layout */
+.financial-columns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: stretch;
+}
+.column-card {
+    flex: 1;
+    min-width: 300px;
+    border: 1px solid #f0f0f0;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+    animation: fadeInUp 1.2s ease;
+}
+.column-card:hover {
+    transform: translateY(-6px);
+}
+
+.items-list { flex-grow: 1; }
+
+.column-title {
+    font-weight: 800;
+    margin-bottom: 10px;
+    font-size: 18px;
+    padding-bottom: 8px;
+}
+.ent-title { color:#16a34a; border-bottom: 2px solid #16a34a; }
+.ded-title { color:#dc2626; border-bottom: 2px solid #dc2626; }
+
+.item { display:flex; justify-content:space-between; gap:10px; padding:8px 6px; border-bottom:1px dashed #eee; font-size:14px; }
+.item:last-child { border-bottom:none; }
+.item-label { color: #555; }
+.item-value { font-weight: 500; color: #333; }
+
+.total-row {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 2px solid #333;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* Net Salary Box */
+.net-salary-container {
+    margin-top: 25px;
+    padding: 20px;
+    background: linear-gradient(135deg, #002D62, #004aad);
+    color: white;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    animation: pulse 3s infinite;
+}
+.net-salary-container h4 { margin: 0 0 10px 0; font-size: 20px; font-weight: 500;}
+.net-salary-container .big-number { font-size: 28px; font-weight: bold; }
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.03); }
+    100% { transform: scale(1); }
+}

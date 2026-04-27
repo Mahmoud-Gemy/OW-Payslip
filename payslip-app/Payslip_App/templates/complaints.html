@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+
+{% block title %}المقترحات والشكاوي{% endblock %}
+
+{% block page_styles %}
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/complaints.css') }}">
+    
+    <style>
+        /* تنسيق الكارت المركزي (الملموم) */
+        .content-card {
+            max-width: 500px !important; 
+            width: 90% !important;
+            margin: 0 auto !important;
+            padding: 30px !important;
+            background: rgba(255, 255, 255, 0.1) !important;
+            backdrop-filter: blur(15px) !important;
+            border: 1px solid rgba(255, 255, 255, 0.2) !important;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3) !important;
+        }
+
+        /* تنسيق الصورة التعبيرية */
+        .content-card img {
+            max-width: 100% !important;
+            height: 180px !important;
+            object-fit: cover !important;
+            border-radius: 12px !important;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* ضبط تموضع الصفحة */
+        #suggestions-page-wrapper {
+            position: relative;
+            min-height: calc(100vh - 100px); /* مخصوم منها مساحة الـ Top Bar */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+    </style>
+{% endblock %}
+
+{% block content %}
+<div id="suggestions-page-wrapper">
+    <div class="gradient-background"></div>
+    <div class="threads-overlay"></div>
+
+    <section class="relative z-10 w-full flex justify-center">
+        <div class="content-card rounded-3xl text-center fade-in-up">
+            
+            <div class="mb-6">
+                <h1 class="text-3xl font-bold mb-2 bg-clip-text text-transparent bg-gradient-to-r from-yellow-300 to-amber-400">صوتك مسموع</h1>
+                <p class="text-gray-300 text-sm">أرسل مقترحك مباشرةً إلى الإدارة عبر القنوات الموضحة.</p>
+            </div>
+
+            <div class="mb-6">
+                <img src="{{ url_for('static', filename='img/contact_us.jpg') }}" alt="Contact Us">
+            </div>
+
+            <div>
+                 <a href="https://orientalweavers.com/" 
+                    target="_blank" 
+                    rel="noopener noreferrer" 
+                    class="about-us-btn bg-yellow-400 text-slate-900 font-bold py-2 px-6 rounded-full text-md inline-block hover:scale-105 transition-transform shadow-lg">
+                    About Us
+                 </a>
+            </div>
+
+        </div>
+    </section>
+</div>
+{% endblock %}

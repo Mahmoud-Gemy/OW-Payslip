@@ -1,0 +1,104 @@
+/* static/css/payslip_details_dark.css */
+
+.content-wrapper {
+    background-color: #0f172a; /* Slate 900 */
+    color: #e2e8f0; /* Slate 300 */
+    padding: 2rem;
+    min-height: 85vh;
+}
+
+.content-card {
+    background: #1e293b; /* Slate 800 */
+    border: 1px solid #334155; /* Slate 700 */
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+.content-card h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #fff;
+}
+
+/* --- New Summary Cards Styles --- */
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.summary-card {
+    background: linear-gradient(145deg, #1e293b, #28364b);
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #334155;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.summary-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.summary-card .icon {
+    font-size: 2.5rem;
+    color: #38bdf8; /* Sky 500 */
+}
+
+.summary-card .value {
+    font-size: 28px;
+    font-weight: bold;
+    color: #f8fafc; /* Slate 50 */
+}
+
+.summary-card .label {
+    font-size: 16px;
+    color: #94a3b8; /* Slate 400 */
+    margin-top: 2px;
+}
+
+/* --- Styles reused from employees page --- */
+.table-container { overflow-x: auto; }
+.styled-table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+.styled-table thead tr { background-color: #0f172a; color: #cbd5e1; text-align: right; }
+.styled-table th, .styled-table td { padding: 12px 15px; white-space: nowrap; }
+.styled-table tbody tr { border-bottom: 1px solid #334155; transition: background-color 0.2s; }
+.styled-table tbody tr:hover { background-color: #334155; }
+
+#searchInput {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px 15px;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    background-color: #1e293b;
+    color: white;
+    margin-bottom: 20px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+#searchInput:focus {
+    outline: none;
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.4);
+}
+
+.view-btn {
+    background-color: #38bdf8; /* Sky 500 */
+    color: #0f172a; /* Slate 900 */
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+.view-btn:hover { background-color: #7dd3fc; /* Sky 300 */ }

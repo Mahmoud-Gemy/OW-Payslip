@@ -1,0 +1,90 @@
+/* static/css/table_dark.css */
+
+.content-wrapper {
+    background-color: #0f172a; /* Slate 900 */
+    color: #e2e8f0; /* Slate 300 */
+    padding: 2rem;
+    min-height: 85vh; /* Adjust height */
+}
+
+.content-card {
+    background: #1e293b; /* Slate 800 */
+    border: 1px solid #334155; /* Slate 700 */
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+.styled-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.styled-table thead tr {
+    background-color: #0f172a; /* Slate 900 */
+    color: #cbd5e1; /* Slate 400 */
+    text-align: right;
+}
+
+.styled-table th, .styled-table td {
+    padding: 12px 15px;
+    white-space: nowrap; /* Prevents text wrapping */
+}
+
+.styled-table tbody tr {
+    border-bottom: 1px solid #334155; /* Slate 700 */
+    transition: background-color 0.2s;
+}
+
+.styled-table tbody tr:hover {
+    background-color: #334155; /* Slate 700 */
+}
+
+#searchInput {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid #475569; /* Slate 600 */
+    border-radius: 8px;
+    background-color: #1e293b; /* Slate 800 */
+    color: white;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+#searchInput:focus {
+    outline: none;
+    border-color: #38bdf8; /* Sky 500 */
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.4);
+}
+
+.edit-btn {
+    color: #7dd3fc; /* Sky 300 */
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.edit-btn:hover {
+    color: #0ea5e9; /* Sky 500 */
+}
+
+.export-btn {
+    background-color: #16a34a; /* Green 600 */
+    color: white;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.export-btn:hover {
+    background-color: #15803d; /* Green 700 */
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(22, 163, 74, 0.3);
+}

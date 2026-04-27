@@ -1,0 +1,54 @@
+# create_admin.py
+from payslip_app import create_app
+from payslip_app.db import get_db_engine
+from payslip_app.models import Employee
+from sqlalchemy.orm import sessionmaker
+from werkzeug.security import generate_password_hash
+import sys
+
+def force_create_admin():
+    app = create_app()
+    with app.app_context():
+        engine = get_db_engine()
+        Session = sessionmaker(bind=engine)
+        session = Session()
+
+        try:
+            # حذف أي محاولة سابقة عشان ميعملش Duplicate
+            session.query(Employee).filter_by(code='sysadmin').delete()
+            session.commit()
+
+            # إنشاء المدير
+            hashed_pw = generate_password_hash('P@$$@w0rd@!#')
+            admin = Employee(
+                code='admin',
+                name='Administrator',
+                national_id='12345678901234',
+                password_hash=hashed_pw,
+                role='admin',
+                is_first_login=False
+            )
+            
+            session.add(admin)
+            session.commit()
+            
+            # تأكيد إن البيانات اتسجلت فعلاً
+            check = session.query(Employee).filter_by(code='admin').first()
+            if check:
+                print("\n" + "="*30)
+                print("✅ تم إنشاء الحساب بنجاح!")
+                print(f"User: {check.code}")
+                print("Pass: admin123")
+                print("="*30)
+            else:
+                print("❌ فشل التسجيل.. حاول مرة أخرى")
+                
+        except Exception as e:
+            session.rollback()
+            print(f"❌ حدث خطأ: {e}")
+        finally:
+            session.close()
+
+if __name__ == "__main__":
+    force_create_admin()
+
